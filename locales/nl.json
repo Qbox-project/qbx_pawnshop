@@ -5,8 +5,8 @@
         "no_items": "Niet genoeg artikelen"
     },
     "success": {
-        "sold": "Je hebt%sx%sverkocht voor $%s",
-        "items_received": "Je hebt%sx%sontvangen"
+        "sold": "Je hebt %s x %s verkocht voor $%s",
+        "items_received": "Je hebt %s x %s ontvangen"
     },
     "info": {
         "title": "Pandjeshuis",
@@ -18,12 +18,12 @@
         "melt": "Smelt artikelen",
         "melt_pawn": "Open de smeltwinkel",
         "melt_pickup": "Gesmolten items ophalen",
-        "pawn_closed": "Pandjeshuis is gesloten. Kom terug tussen%s:00 uur -%s:00 uur",
+        "pawn_closed": "Pandjeshuis is gesloten. Kom terug tussen %s:00 uur - %s:00 uur",
         "sell_items": "Verkoopprijs $%s",
         "back": "⬅ Ga terug",
-        "melt_item": "Smelt%s",
-        "max": "Maximaal bedrag%s",
+        "melt_item": "Smelt %s",
+        "max": "Maximaal bedrag %s",
         "submit": "Smelten",
-        "melt_wait": "Geef me%sminuten en ik laat je spullen smelten"
+        "melt_wait": "Geef me %s minuten en ik laat je spullen smelten"
     }
 }
