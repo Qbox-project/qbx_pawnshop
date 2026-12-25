@@ -18,7 +18,7 @@
         "melt": "Smelt artikelen",
         "melt_pawn": "Open de smeltwinkel",
         "melt_pickup": "Gesmolten items ophalen",
-        "pawn_closed": "Pandjeshuis is gesloten. Kom terug tussen %s:00 uur - %s:00 uur",
+        "pawn_closed": "Pandjeshuis is gesloten. Kom terug tussen %s:00 en %s:00 uur",
         "sell_items": "Verkoopprijs $%s",
         "back": "⬅ Ga terug",
         "melt_item": "Smelt %s",
