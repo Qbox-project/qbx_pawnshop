@@ -12,7 +12,7 @@
         "title": "當舖",
         "subject": "熔解物品",
         "message": "我們已經將您的物品熔解完成, 您隨時可以來取.",
-        "open_pawn": "與%s交易",
+        "open_pawn": "打開當舖",
         "sell": "典當物品",
         "sell_pawn": "將物品賣給當舖",
         "melt": "熔解物品",
