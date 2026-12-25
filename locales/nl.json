@@ -22,7 +22,7 @@
         "sell_items": "Verkoopprijs $%s",
         "back": "⬅ Ga terug",
         "melt_item": "Smelt %s",
-        "max": "Maximaal bedrag %s",
+        "max": "Maximaal aantal %s",
         "submit": "Smelten",
         "melt_wait": "Geef me %s minuten en ik laat je spullen smelten"
     }
