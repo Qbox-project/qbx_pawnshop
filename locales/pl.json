@@ -2,7 +2,10 @@
   "error": {
     "negative": "Próba sprzedaży ujemnej ilości?",
     "no_melt": "Nie przekazano nic do przetopienia...",
-    "no_items": "Niewystarczająca liczba przedmiotów"
+    "no_items": "Niewystarczająca liczba przedmiotów",
+    "not_ready": "Twoje przedmioty nie są jeszcze przetopione",
+    "no_space": "Nie możesz teraz unieść przetopionych przedmiotów",
+    "pickup_failed": "Nie udało się wydać przetopionych przedmiotów, skontaktuj się z administracją"
   },
   "success": {
     "sold": "Sprzedano %s x %s za $%s",

@@ -2,7 +2,10 @@
     "error": {
         "negative": "Vous essayez de vendre une quantitée négative?",
         "no_melt": "Vous ne m'avez rien donné à fondre...",
-        "no_items": "Pas assez d'objet"
+        "no_items": "Pas assez d'objet",
+        "not_ready": "Vos objets n'ont pas encore fini de fondre",
+        "no_space": "Vous ne pouvez pas porter les objets fondus pour le moment",
+        "pickup_failed": "Vos objets fondus n'ont pas pu vous être remis, contactez le staff"
     },
     "success": {
         "sold": "Vous avez vendu %s x %s pour $%s",

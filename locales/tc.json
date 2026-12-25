@@ -2,7 +2,10 @@
     "error": {
         "negative": "沒有更多的物品可以販售?",
         "no_melt": "您沒有什麼東西可以熔解...",
-        "no_items": "物品不足"
+        "no_items": "物品不足",
+        "not_ready": "您的物品還沒有熔解完成",
+        "no_space": "您現在拿不了這些熔解好的物品",
+        "pickup_failed": "無法將熔解好的物品交給您, 請聯絡管理人員"
     },
     "success": {
         "sold": "販賣了 %s 個 %s 得款 $%s",

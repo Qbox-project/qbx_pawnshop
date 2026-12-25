@@ -2,7 +2,10 @@
     "error": {
         "negative": "Zkoušíte prodat záporné množství?",
         "no_melt": "Nedal jste mi nic k rozpuštění...",
-        "no_items": "Nedostatek položek"
+        "no_items": "Nedostatek položek",
+        "not_ready": "Vaše předměty ještě nejsou roztavené",
+        "no_space": "Roztavené předměty teď neunesete",
+        "pickup_failed": "Roztavené předměty se nepodařilo předat, kontaktujte administrátory"
     },
     "success": {
         "sold": "Prodali jste %s x %s za $%s",

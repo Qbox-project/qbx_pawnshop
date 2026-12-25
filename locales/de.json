@@ -2,7 +2,10 @@
     "error": {
         "negative": "Versuchst du, eine negative Menge zu verkaufen?",
         "no_melt": "Du hast mir nichts zum Schmelzen gegeben...",
-        "no_items": "Nicht genug Gegenstände"
+        "no_items": "Nicht genug Gegenstände",
+        "not_ready": "Deine Gegenstände sind noch nicht fertig geschmolzen",
+        "no_space": "Du kannst die geschmolzenen Gegenstände gerade nicht tragen",
+        "pickup_failed": "Deine geschmolzenen Gegenstände konnten nicht übergeben werden, wende dich an einen Admin"
     },
     "success": {
         "sold": "Du hast %s x %s für $%s verkauft",

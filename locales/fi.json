@@ -2,7 +2,10 @@
     "error": {
         "negative": "Yritätkö myydä virheellistä määrää meille?",
         "no_melt": "Sinulla ei ole mitään annettavaa minulle...",
-        "no_items": "Ei tarpeaski itemeitä"
+        "no_items": "Ei tarpeaski itemeitä",
+        "not_ready": "Esineidesi sulatus on vielä kesken",
+        "no_space": "Et pysty nyt kantamaan sulatettuja esineitä",
+        "pickup_failed": "Sulatettuja esineitä ei voitu luovuttaa, ota yhteyttä ylläpitoon"
     },
     "success": {
         "sold": "Sinä sait myytyä %s x %s hintaan $%s",
