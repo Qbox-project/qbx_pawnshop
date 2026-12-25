@@ -2,7 +2,10 @@
     "error": {
         "negative": "Cerchi di vendere una cifra negativa?",
         "no_melt": "Non mi hai dato niente da sciogliere...",
-        "no_items": "Articoli non sufficienti"
+        "no_items": "Articoli non sufficienti",
+        "not_ready": "I tuoi articoli non sono ancora stati fusi",
+        "no_space": "Non puoi portare gli oggetti fusi in questo momento",
+        "pickup_failed": "Non è stato possibile consegnarti gli oggetti fusi, contatta lo staff"
     },
     "success": {
         "sold": "Hai venduto %s x %s per $%s",

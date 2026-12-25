@@ -2,7 +2,10 @@
   "error": {
     "negative": "Negatif miktarda satış mı deniyorsun?",
     "no_melt": "Eritmem için bana hiçbir şey vermedin...",
-    "no_items": "Yeterli eşya yok"
+    "no_items": "Yeterli eşya yok",
+    "not_ready": "Eşyalarının eritilmesi henüz bitmedi",
+    "no_space": "Eritilen eşyaları şu anda taşıyamazsın",
+    "pickup_failed": "Eritilen eşyaların teslim edilemedi, yetkililere ulaş"
   },
   "success": {
     "sold": "%s adet %s'yi $%s karşılığında sattın",

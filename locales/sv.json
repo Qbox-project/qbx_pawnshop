@@ -2,7 +2,10 @@
     "error": {
         "negative": "Du försöker sälja ett negativt antal?",
         "no_melt": "Du gav mig inget att smälta ner...",
-        "no_items": "Du har inte tillräckligt med prylar"
+        "no_items": "Du har inte tillräckligt med prylar",
+        "not_ready": "Dina föremål har inte smält klart än",
+        "no_space": "Du kan inte bära de nedsmälta föremålen just nu",
+        "pickup_failed": "Dina nedsmälta föremål kunde inte lämnas över, kontakta en admin"
     },
     "success": {
         "sold": "Du har sålt %s x %s för $%s",

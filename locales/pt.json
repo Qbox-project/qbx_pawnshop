@@ -2,7 +2,10 @@
     "error": {
         "negative": "A tentar vender uma quantidade negativa?",
         "no_melt": "Não me deste nada para fundir..",
-        "no_items": "Items insuficientes"
+        "no_items": "Items insuficientes",
+        "not_ready": "Os teus items ainda não acabaram de fundir",
+        "no_space": "Não consegues carregar os items fundidos neste momento",
+        "pickup_failed": "Não foi possível entregar-te os items fundidos, contacta a staff"
     },
     "success": {
         "sold": "Tu vendeste %s x %s por %s€",

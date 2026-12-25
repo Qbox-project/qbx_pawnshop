@@ -2,7 +2,10 @@
     "error": {
         "negative": "Probeert u een negatief bedrag te verkopen?",
         "no_melt": "Je hebt me niets gegeven om te smelten...",
-        "no_items": "Niet genoeg artikelen"
+        "no_items": "Niet genoeg artikelen",
+        "not_ready": "Je items zijn nog niet klaar met smelten",
+        "no_space": "Je kunt de gesmolten items nu niet dragen",
+        "pickup_failed": "Je gesmolten items konden niet worden overhandigd, neem contact op met een admin"
     },
     "success": {
         "sold": "Je hebt %s x %s verkocht voor $%s",
