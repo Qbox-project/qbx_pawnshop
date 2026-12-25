@@ -12,7 +12,7 @@ end
 ---@param id string
 ---@param reason string
 local function exploitBan(id, reason)
-    MySQL.insert('INSERT INTO bans (name, license, discord, ip, reason, expire, bannedby) VALUES (?, ?, ?, ?, ?, ?, ?)',
+    MySQL.insert('INSERT INTO bans (name, license, discord, ip, reason, expire, bannedby) VALUES (LEFT(?, 50), ?, ?, ?, ?, ?, ?)',
         {
             GetPlayerName(id),
             GetPlayerIdentifierByType(id, 'license'),
