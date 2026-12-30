@@ -262,7 +262,7 @@ RegisterNetEvent('qb-pawnshop:client:openPawn', function(data)
                     event = 'qb-pawnshop:client:pawnitems',
                     args = {
                         name = invItem.name,
-                        amount = invItem.amount
+                        amount = invItem.count
                     }
                 }
             end
